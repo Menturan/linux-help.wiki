@@ -18,6 +18,7 @@ Create a file in `/etc/logrotate.d/my-log-conf` and paste the following. Modify 
 
 ### Debug
 The following command will debug your settings and doesn’t actually do anything. It will output how it interpret you settings.
+
 `logrotate -d /etc/logrotate.d/my-log-conf`
 ### Run immediately
 `logrotate -f /etc/logrotate.d/my-log-conf`
