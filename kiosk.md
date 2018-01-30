@@ -1,0 +1,1 @@
+Rspberry kiosk-mode.
