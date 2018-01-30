@@ -11,10 +11,10 @@ Create a file in `/etc/logrotate.d/my-log-conf` and paste the following. Modify 
 ```
 - notifempty - Wont rotate logs if empty.
 - daily - Rotates logs daily.
-- rotate <N> - How many rotates to keep logs. After N rotates, oldest logs will be deleted.
+- rotate _\<N\>_ - How many rotates to keep logs. After N rotates, oldest logs will be deleted.
 - missingok - Don't raise error if there are no log files.
 - compress - Compress logs when rotating.
-- size <N>k/M - Rotate only if logs is equal or bigger. k=kilobytes, M=megabytes.
+- size _\<N\>k\/M_ - Rotate only if logs is equal or bigger. k=kilobytes, M=megabytes.
 
 ### Debug
 The following command will debug your settings and doesn’t actually do anything. It will output how it interpret you settings.
