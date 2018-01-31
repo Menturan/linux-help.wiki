@@ -26,4 +26,5 @@ WantedBy=multi-user.target
 - Type - _simple_=Run as a simple normal service.
 - Restart - _on-failure_=Restart if process exits with error exit code. [Alternatives](https://www.freedesktop.org/software/systemd/man/systemd.service.html#Restart=)
 - StandardOutput/StandardError - [Alternatives](https://www.freedesktop.org/software/systemd/man/systemd.exec.html#StandardOutput=)
-## [More info](https://www.freedesktop.org/software/systemd/man/systemd.service.html)
+## [More info](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
+## [More info 2](https://www.freedesktop.org/software/systemd/man/systemd.service.html)
