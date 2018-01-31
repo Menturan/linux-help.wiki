@@ -21,7 +21,7 @@ SyslogIdentifier=<What the service should be identified by in syslogs>
 WantedBy=multi-user.target
 ```
 #### [Unit]
-- After - 
+- After - Which runlevel the process should have. [More info](https://wiki.archlinux.org/index.php/systemd#Targets)
 #### [Service]
 - Type - _simple_=Run as a simple normal service.
 - Restart - _on-failure_=Restart if process exits with error exit code. [Alternatives](https://www.freedesktop.org/software/systemd/man/systemd.service.html#Restart=)
