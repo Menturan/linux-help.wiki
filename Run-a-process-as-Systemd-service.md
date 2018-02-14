@@ -1,5 +1,3 @@
-Table of Contents
-=================
 * [System service](#system-service)
   * [Create](#create)
   * [Manage](#manage)
@@ -45,8 +43,8 @@ WantedBy=multi-user.target
 `journalctl -u <service-name>.service`
 
 ## More info
-**[Digitalocean explains systemd very good with examples](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)**
-**[Manpage - systemd](https://www.freedesktop.org/software/systemd/man/systemd.service.html)**
+- **[Digitalocean explains systemd very good with examples](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)**
+- **[Manpage - systemd](https://www.freedesktop.org/software/systemd/man/systemd.service.html)**
 
 # User service
 If you don’t have permission to run a system service or if your service is dependent on a user session or it is just necessary to be run if a user is logged in, then a user service is appropriate. 
@@ -85,4 +83,4 @@ WantedBy=multi-user.target
 
 ## More info
 
-**[Wiki.archlinux.org is a great resource](https://wiki.archlinux.org/index.php/Systemd/User)**
+- **[Wiki.archlinux.org is a great resource](https://wiki.archlinux.org/index.php/Systemd/User)**
