@@ -3,9 +3,9 @@
   * [Manage](#manage)
   * [More info](#more-info)
 * [User service](#user-service)
-  * [Create](#create)
-  * [Manage](#manage)
-  * [More info](#more-info)
+  * [Create](#create-1)
+  * [Manage](#manage-1)
+  * [More info](#more-info-1)
 
 
 # System service
@@ -51,6 +51,8 @@ If you don’t have permission to run a system service or if your service is dep
 
 
 A user service is run once per user. If you log in as a user local and over ssh, there will only be one service running.
+
+## Create
 
 Start by create your service file in `~/.config/systemd/user/my-uber-user-service.service`.
 ```
