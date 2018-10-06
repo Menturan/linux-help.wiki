@@ -3,7 +3,7 @@ These instructions assumes that you are using Raspbian Stretch.
 Start by inserting/mounting your Raspbian-sd-card to your computer. 
 
 # Wifi
-Go to the filesystem-partition of you sd-card and modify the `etc/wpa_supplicant/wpa_supplicant.conf` by adding the following:
+Navigate to the filesystem-partition of you sd-card and modify the `etc/wpa_supplicant/wpa_supplicant.conf` by adding the following:
 ```
 ctrlinterface=DIR=/var/run/wpasupplicant
 GROUP=netdev
