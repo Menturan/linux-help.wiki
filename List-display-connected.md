@@ -1,7 +1,7 @@
 Determine what to set `$DISPLAY` environmental variable to by running the following:
 ```bash
-netstat -lnt | awk '
-    sub(/.*:/,"",$4) && $4 >= 6000 && $4 < 6100 {
-      print ($1 == "tcp6" ? "ip6-localhost:" : "localhost:") ($4 - 6000)
-    }'
+ps -u $(id -u) -o pid= | \
+    while read pid; do
+        cat /proc/$pid/environ 2>/dev/null | tr '\0' '\n' | grep '^DISPLAY=:'
+    done | grep -o ':[0-9]*' | sort -u
 ```
